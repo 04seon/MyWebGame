@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "baneulsil",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "BaneulSil/serve.ps1", "-Port", "8123"],
+      "port": 8123
+    },
+    {
+      "name": "gnft-team",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "C:/Users/mbc/AppData/Local/Temp/claude/07a7e6c1607f1ff6/da4cc2ff-9a18-429d-bb87-e541274c2153/scratchpad/serve-dir.ps1", "-Port", "8125", "-Root", "C:/Project_seon/GNFT_Team"],
+      "port": 8125
+    }
+  ]
+}
